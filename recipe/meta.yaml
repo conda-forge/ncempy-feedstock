@@ -1,13 +1,13 @@
 {% set name = "ncempy" %}
-{% set version = "1.14" %}
+{% set version = "1.18" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 687382c76b148d421403189418515539b6e1d8cae7fbd12a7d7b6732f2ce3724
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: 81e8d3d2808f1c6a8192f30840bc68ae2050698adcfc6e833b027307c411a3d6
 
 build:
   number: 0
